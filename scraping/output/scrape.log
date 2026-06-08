@@ -1,0 +1,248 @@
+
+=== TOPIC: physicochemical ===
+
+-- Query: shrimp pond dissolved oxygen water quality
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20pond%20dissolved%20oxygen%20water%
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20pond%20dissolved%20oxygen%20water%
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20pond%20dissolved%20oxygen%20water%
+    -> 0 DOAJ results
+
+-- Query: Litopenaeus vannamei pH alkalinity
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/Litopenaeus%20vannamei%20pH%20alkalinity
+  [HTTP 403] https://doaj.org/api/search/articles/Litopenaeus%20vannamei%20pH%20alkalinity
+  [HTTP 403] https://doaj.org/api/search/articles/Litopenaeus%20vannamei%20pH%20alkalinity
+    -> 0 DOAJ results
+
+-- Query: shrimp culture temperature salinity
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20culture%20temperature%20salinity
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20culture%20temperature%20salinity
+  [HTTP 403] https://doaj.org/api/search/articles/shrimp%20culture%20temperature%20salinity
+    -> 0 DOAJ results
+
+-- Query: carcinicultura qualidade agua parametros
+  Europe PMC...
+  [HTTP 502] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+    -> 0 Europe PMC results
+  PubMed...
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/carcinicultura%20qualidade%20agua%20paramet
+  [HTTP 403] https://doaj.org/api/search/articles/carcinicultura%20qualidade%20agua%20paramet
+  [HTTP 403] https://doaj.org/api/search/articles/carcinicultura%20qualidade%20agua%20paramet
+    -> 0 DOAJ results
+  Embrapa (PT)...
+
+=== TOPIC: nitrogen ===
+
+-- Query: ammonia toxicity Penaeus vannamei
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/ammonia%20toxicity%20Penaeus%20vannamei
+  [HTTP 403] https://doaj.org/api/search/articles/ammonia%20toxicity%20Penaeus%20vannamei
+  [HTTP 403] https://doaj.org/api/search/articles/ammonia%20toxicity%20Penaeus%20vannamei
+    -> 0 DOAJ results
+
+-- Query: nitrite shrimp pond aquaculture
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/nitrite%20shrimp%20pond%20aquaculture
+  [HTTP 403] https://doaj.org/api/search/articles/nitrite%20shrimp%20pond%20aquaculture
+  [HTTP 403] https://doaj.org/api/search/articles/nitrite%20shrimp%20pond%20aquaculture
+    -> 0 DOAJ results
+
+-- Query: hydrogen sulfide shrimp culture
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 1 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/hydrogen%20sulfide%20shrimp%20culture
+  [HTTP 403] https://doaj.org/api/search/articles/hydrogen%20sulfide%20shrimp%20culture
+  [HTTP 403] https://doaj.org/api/search/articles/hydrogen%20sulfide%20shrimp%20culture
+    -> 0 DOAJ results
+
+-- Query: amonia nitrito camarao cultivo
+  Europe PMC...
+    -> 0 Europe PMC results
+  PubMed...
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/amonia%20nitrito%20camarao%20cultivo
+  [HTTP 403] https://doaj.org/api/search/articles/amonia%20nitrito%20camarao%20cultivo
+  [HTTP 403] https://doaj.org/api/search/articles/amonia%20nitrito%20camarao%20cultivo
+    -> 0 DOAJ results
+
+=== TOPIC: systems ===
+
+-- Query: biofloc technology shrimp BFT
+  Europe PMC...
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+    -> 0 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/biofloc%20technology%20shrimp%20BFT
+  [HTTP 403] https://doaj.org/api/search/articles/biofloc%20technology%20shrimp%20BFT
+  [HTTP 403] https://doaj.org/api/search/articles/biofloc%20technology%20shrimp%20BFT
+    -> 0 DOAJ results
+
+-- Query: recirculating aquaculture system shrimp RAS
+  Europe PMC...
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+  [HTTP 503] https://www.ebi.ac.uk/europepmc/webservices/rest/search
+    -> 0 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/recirculating%20aquaculture%20system%20shri
+  [HTTP 403] https://doaj.org/api/search/articles/recirculating%20aquaculture%20system%20shri
+  [HTTP 403] https://doaj.org/api/search/articles/recirculating%20aquaculture%20system%20shri
+    -> 0 DOAJ results
+
+-- Query: probiotics shrimp pond water
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/probiotics%20shrimp%20pond%20water
+  [HTTP 403] https://doaj.org/api/search/articles/probiotics%20shrimp%20pond%20water
+  [HTTP 403] https://doaj.org/api/search/articles/probiotics%20shrimp%20pond%20water
+    -> 0 DOAJ results
+
+-- Query: bioflocos camarao
+  Europe PMC...
+    -> 0 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/bioflocos%20camarao
+  [HTTP 403] https://doaj.org/api/search/articles/bioflocos%20camarao
+  [HTTP 403] https://doaj.org/api/search/articles/bioflocos%20camarao
+    -> 0 DOAJ results
+
+-- Query: aeration shrimp pond dissolved oxygen
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 1 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/aeration%20shrimp%20pond%20dissolved%20oxyg
+  [HTTP 403] https://doaj.org/api/search/articles/aeration%20shrimp%20pond%20dissolved%20oxyg
+  [HTTP 403] https://doaj.org/api/search/articles/aeration%20shrimp%20pond%20dissolved%20oxyg
+    -> 0 DOAJ results
+  Embrapa (PT)...
+
+=== TOPIC: diseases ===
+
+-- Query: WSSV white spot shrimp water quality
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/WSSV%20white%20spot%20shrimp%20water%20qual
+  [HTTP 403] https://doaj.org/api/search/articles/WSSV%20white%20spot%20shrimp%20water%20qual
+  [HTTP 403] https://doaj.org/api/search/articles/WSSV%20white%20spot%20shrimp%20water%20qual
+    -> 0 DOAJ results
+
+-- Query: AHPND EMS Vibrio parahaemolyticus shrimp
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/AHPND%20EMS%20Vibrio%20parahaemolyticus%20s
+  [HTTP 403] https://doaj.org/api/search/articles/AHPND%20EMS%20Vibrio%20parahaemolyticus%20s
+  [HTTP 403] https://doaj.org/api/search/articles/AHPND%20EMS%20Vibrio%20parahaemolyticus%20s
+    -> 0 DOAJ results
+
+-- Query: EHP Enterocytozoon hepatopenaei shrimp
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/EHP%20Enterocytozoon%20hepatopenaei%20shrim
+  [HTTP 403] https://doaj.org/api/search/articles/EHP%20Enterocytozoon%20hepatopenaei%20shrim
+  [HTTP 403] https://doaj.org/api/search/articles/EHP%20Enterocytozoon%20hepatopenaei%20shrim
+    -> 0 DOAJ results
+
+-- Query: Vibrio shrimp aquaculture
+  Europe PMC...
+    -> 15 Europe PMC results
+  PubMed...
+    -> 15 PubMed results
+  Crossref...
+    -> 10 Crossref results
+  DOAJ...
+  [HTTP 403] https://doaj.org/api/search/articles/Vibrio%20shrimp%20aquaculture
+  [HTTP 403] https://doaj.org/api/search/articles/Vibrio%20shrimp%20aquaculture
+  [HTTP 403] https://doaj.org/api/search/articles/Vibrio%20shrimp%20aquaculture
+    -> 0 DOAJ results
+
+[physicochemical] 130 -> 126 after dedupe
+
+[nitrogen] 116 -> 111 after dedupe
+
+[systems] 141 -> 138 after dedupe
+
+[diseases] 160 -> 155 after dedupe
+
+✓ Saved to /home/user/Camarito/scraping/output/scraped_data.json
